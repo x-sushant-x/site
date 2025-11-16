@@ -1,3 +1,59 @@
 @use "./base.scss";
 
-// put your custom CSS here!
+body {
+  font-size: 0.9rem;
+}
+
+
+a,
+a:visited,
+a:hover,
+a:active {
+  font-weight: normal !important;
+  color: #4da3ff !important;
+}
+
+.page-title a {
+  color: #97C22E !important;
+  text-decoration: none; 
+  font-weight: bold !important;
+}
+
+.page-title a:hover {
+  color: #97C22E !important;
+}
+
+.page-title a:visited {
+  color: #97C22E !important;
+}
+
+/* Remove default line arrow */
+.folder-icon {
+  display: none !important;
+}
+
+.folder-container::before {
+  content: "📁";
+  margin-right: 6px;
+  font-size: 15px;
+  position: relative;
+  top: 1px;
+}
+
+.folder-outer[aria-expanded="true"] ~ .folder-container::before,
+.folder-container + .folder-outer[aria-expanded="true"]::before {
+  content: "📂";
+}
+
+
+h1 {
+  color: #e5e5e5 !important;
+}
+
+h2 {
+  color: #cccccc !important;
+}
+
+h3, h4 {
+  color: #b3b3b3 !important;
+}
